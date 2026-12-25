@@ -1,0 +1,14 @@
+/tools/
+/build/
+**/.netlify/
+**/node_modules/
+*.p12
+*.keystore
+*.jks
+*.key
+private.txt
+.env*
+*.zip
+/*.exe
+/*.apk
+*.log
