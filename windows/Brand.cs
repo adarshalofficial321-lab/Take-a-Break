@@ -1,0 +1,5 @@
+[assembly: System.Reflection.AssemblyTitle("Take a Break")]
+[assembly: System.Reflection.AssemblyProduct("Take a Break")]
+[assembly: System.Reflection.AssemblyDescription("Take a Break")]
+[assembly: System.Reflection.AssemblyVersion("9.0.0.0")]
+[assembly: System.Reflection.AssemblyFileVersion("9.0.0.0")]

@@ -1,0 +1,46 @@
+Take a Break 9 | Windows, Android and Netlify
+
+1. Choose the file for your device from the Release folder or the ZIP.
+   Windows: Open Take a Break Setup.exe to install for your Windows user.
+   If a portable version is running, sync first and exit it. Older versions
+   without a tray Exit command can be closed in Task Manager.
+   Setup adds a Start menu entry and an Installed Apps uninstaller.
+   Desktop shortcut and launch at sign-in are optional. You can also
+   change startup by right-clicking the tray icon. Exit before uninstalling.
+   Android: Open Take a Break.apk. On this phone offers App info and
+   uninstall, plus Add to Home screen on launchers that support it.
+   Android manages the Accessibility service. There is no extra boot task.
+2. Click Create account on ONE device. Choose a username (3–32 letters, digits,
+   dots, underscores or hyphens, starting with a letter or digit), a unique
+   password of 15–128 characters, an email address and a daily limit.
+   Keep the password in your password manager. This version does not verify
+   email, provide forgotten-password recovery or use Google OAuth.
+3. Sign in with the same username and password on each additional device.
+   The first view is read-only. Tap Connect this device on each one you
+   want to monitor. Sign out stops monitoring and disconnects that session.
+4. On Android choose YouTube and/or Instagram and review the Accessibility
+   disclosure. Android must allow installation and the phone owner must
+   enable Accessibility. Play Protect may still block this APK. Leave
+   protections enabled. Account login cannot override an installation block.
+5. Use Settings on Windows or Account on Android to see connected devices,
+   change your password, schedule a new daily limit or sign out.
+   Changing your password renews this session and revokes all previous ones.
+   Other devices will ask you to sign in when they reconnect.
+   Five failed password checks in a minute temporarily pause authentication.
+6. Device counts sync over HTTPS across different networks. Offline counts
+   merge on reconnect during the same day. Sync before signing out.
+   The shared limit can be exceeded briefly while offline or syncing.
+   Midnight reset and night break (10 PM to 7 AM) use India time.
+   A changed limit takes effect after 24 hours at the next sync. Replacing
+   a pending request restarts the wait. Sessions expire after 90 days.
+7. Windows checks the active browser for short-video URLs. The optional
+   automatic exit switch watches for programs listed in Settings. After
+   a match, manually restart the EXE once the program has closed.
+8. Detection of saved items and short-video screens depends on app layouts.
+   The Android service targets the native YouTube and Instagram apps.
+   Old phone-code profiles remain separate. New accounts start fresh.
+
+Service https://reelguard-sync-6b2d47.netlify.app
+The old sync endpoint is retained for compatibility. Use version 9 on
+both sides for username login. Never send passwords to another person.
+No personal account is created for you during installation.
